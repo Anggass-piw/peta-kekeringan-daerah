@@ -1,6 +1,12 @@
 # peta-kekeringan-daerah
 
+![Language](https://img.shields.io/badge/Language-HTML-E34F26?style=flat-square)
+![Category](https://img.shields.io/badge/Domain-Bencana%20%26%20Kebencanaan-F97316?style=flat-square)
+![Portfolio](https://img.shields.io/badge/Portfolio-Indonesia%20Applied%20Math-0F172A?style=flat-square)
+
 Perhitungan SPI-3 per provinsi dari data curah hujan bulanan dan peta choropleth interaktif (Plotly + Flask).
+
+![Preview peta-kekeringan-daerah](assets/preview.png)
 
 ## Struktur Proyek
 
@@ -39,3 +45,7 @@ dsb.) dengan skema kolom yang sama.
 ## Lisensi
 
 MIT
+
+---
+
+> Bagian dari portofolio **100 Proyek Matematika Terapan & Pemodelan Data Indonesia** oleh [@Anggass-piw](https://github.com/Anggass-piw).
