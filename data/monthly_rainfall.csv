@@ -1,0 +1,1981 @@
+province,year,month,rainfall_mm
+Aceh,2014,1,161.5
+Aceh,2014,2,163.5
+Aceh,2014,3,98.2
+Aceh,2014,4,267.4
+Aceh,2014,5,253.2
+Aceh,2014,6,337.7
+Aceh,2014,7,349.6
+Aceh,2014,8,278.5
+Aceh,2014,9,151.0
+Aceh,2014,10,166.1
+Aceh,2014,11,83.9
+Aceh,2014,12,95.6
+Aceh,2015,1,237.9
+Aceh,2015,2,189.2
+Aceh,2015,3,264.3
+Aceh,2015,4,194.5
+Aceh,2015,5,299.4
+Aceh,2015,6,289.9
+Aceh,2015,7,143.9
+Aceh,2015,8,500.3
+Aceh,2015,9,160.0
+Aceh,2015,10,59.2
+Aceh,2015,11,82.2
+Aceh,2015,12,149.6
+Aceh,2016,1,50.0
+Aceh,2016,2,203.2
+Aceh,2016,3,204.5
+Aceh,2016,4,196.0
+Aceh,2016,5,390.3
+Aceh,2016,6,325.3
+Aceh,2016,7,154.5
+Aceh,2016,8,125.2
+Aceh,2016,9,135.1
+Aceh,2016,10,88.1
+Aceh,2016,11,124.9
+Aceh,2016,12,59.2
+Aceh,2017,1,96.0
+Aceh,2017,2,265.6
+Aceh,2017,3,274.4
+Aceh,2017,4,364.0
+Aceh,2017,5,59.0
+Aceh,2017,6,375.0
+Aceh,2017,7,103.2
+Aceh,2017,8,222.6
+Aceh,2017,9,155.8
+Aceh,2017,10,36.8
+Aceh,2017,11,95.7
+Aceh,2017,12,41.5
+Aceh,2018,1,248.0
+Aceh,2018,2,194.0
+Aceh,2018,3,185.2
+Aceh,2018,4,385.1
+Aceh,2018,5,493.1
+Aceh,2018,6,762.2
+Aceh,2018,7,148.1
+Aceh,2018,8,57.2
+Aceh,2018,9,311.0
+Aceh,2018,10,110.8
+Aceh,2018,11,145.8
+Aceh,2018,12,80.1
+Aceh,2019,1,137.2
+Aceh,2019,2,180.8
+Aceh,2019,3,298.4
+Aceh,2019,4,319.8
+Aceh,2019,5,592.5
+Aceh,2019,6,443.0
+Aceh,2019,7,260.4
+Aceh,2019,8,192.3
+Aceh,2019,9,183.5
+Aceh,2019,10,95.7
+Aceh,2019,11,85.5
+Aceh,2019,12,125.3
+Aceh,2020,1,124.6
+Aceh,2020,2,368.4
+Aceh,2020,3,809.2
+Aceh,2020,4,482.7
+Aceh,2020,5,434.5
+Aceh,2020,6,127.6
+Aceh,2020,7,496.5
+Aceh,2020,8,250.1
+Aceh,2020,9,141.3
+Aceh,2020,10,177.0
+Aceh,2020,11,182.9
+Aceh,2020,12,145.4
+Aceh,2021,1,50.8
+Aceh,2021,2,96.1
+Aceh,2021,3,244.2
+Aceh,2021,4,144.1
+Aceh,2021,5,223.2
+Aceh,2021,6,196.2
+Aceh,2021,7,134.1
+Aceh,2021,8,152.9
+Aceh,2021,9,74.3
+Aceh,2021,10,119.1
+Aceh,2021,11,103.8
+Aceh,2021,12,94.2
+Aceh,2022,1,152.3
+Aceh,2022,2,136.1
+Aceh,2022,3,118.6
+Aceh,2022,4,183.6
+Aceh,2022,5,275.7
+Aceh,2022,6,49.5
+Aceh,2022,7,46.2
+Aceh,2022,8,97.9
+Aceh,2022,9,71.2
+Aceh,2022,10,71.1
+Aceh,2022,11,40.7
+Aceh,2022,12,60.9
+Aceh,2023,1,86.4
+Aceh,2023,2,186.3
+Aceh,2023,3,74.7
+Aceh,2023,4,130.0
+Aceh,2023,5,186.6
+Aceh,2023,6,156.6
+Aceh,2023,7,121.1
+Aceh,2023,8,41.9
+Aceh,2023,9,102.5
+Aceh,2023,10,81.4
+Aceh,2023,11,73.8
+Aceh,2023,12,128.3
+Aceh,2024,1,53.6
+Aceh,2024,2,103.7
+Aceh,2024,3,103.6
+Aceh,2024,4,189.1
+Aceh,2024,5,309.1
+Aceh,2024,6,256.8
+Aceh,2024,7,55.4
+Aceh,2024,8,73.6
+Aceh,2024,9,77.1
+Aceh,2024,10,62.3
+Aceh,2024,11,13.9
+Aceh,2024,12,101.9
+Sumatera Utara,2014,1,267.2
+Sumatera Utara,2014,2,157.4
+Sumatera Utara,2014,3,392.4
+Sumatera Utara,2014,4,217.3
+Sumatera Utara,2014,5,306.6
+Sumatera Utara,2014,6,152.9
+Sumatera Utara,2014,7,213.9
+Sumatera Utara,2014,8,265.4
+Sumatera Utara,2014,9,105.0
+Sumatera Utara,2014,10,213.9
+Sumatera Utara,2014,11,126.6
+Sumatera Utara,2014,12,112.2
+Sumatera Utara,2015,1,69.5
+Sumatera Utara,2015,2,172.3
+Sumatera Utara,2015,3,315.3
+Sumatera Utara,2015,4,727.5
+Sumatera Utara,2015,5,152.3
+Sumatera Utara,2015,6,304.7
+Sumatera Utara,2015,7,278.8
+Sumatera Utara,2015,8,104.3
+Sumatera Utara,2015,9,94.6
+Sumatera Utara,2015,10,213.8
+Sumatera Utara,2015,11,278.5
+Sumatera Utara,2015,12,55.9
+Sumatera Utara,2016,1,207.1
+Sumatera Utara,2016,2,57.2
+Sumatera Utara,2016,3,180.5
+Sumatera Utara,2016,4,151.1
+Sumatera Utara,2016,5,338.9
+Sumatera Utara,2016,6,374.8
+Sumatera Utara,2016,7,163.4
+Sumatera Utara,2016,8,140.0
+Sumatera Utara,2016,9,86.4
+Sumatera Utara,2016,10,110.5
+Sumatera Utara,2016,11,347.0
+Sumatera Utara,2016,12,142.2
+Sumatera Utara,2017,1,132.9
+Sumatera Utara,2017,2,159.6
+Sumatera Utara,2017,3,80.8
+Sumatera Utara,2017,4,471.4
+Sumatera Utara,2017,5,279.7
+Sumatera Utara,2017,6,534.6
+Sumatera Utara,2017,7,306.6
+Sumatera Utara,2017,8,248.8
+Sumatera Utara,2017,9,157.7
+Sumatera Utara,2017,10,124.4
+Sumatera Utara,2017,11,40.0
+Sumatera Utara,2017,12,292.2
+Sumatera Utara,2018,1,255.9
+Sumatera Utara,2018,2,173.1
+Sumatera Utara,2018,3,196.2
+Sumatera Utara,2018,4,253.2
+Sumatera Utara,2018,5,253.2
+Sumatera Utara,2018,6,185.5
+Sumatera Utara,2018,7,232.2
+Sumatera Utara,2018,8,205.3
+Sumatera Utara,2018,9,123.3
+Sumatera Utara,2018,10,208.4
+Sumatera Utara,2018,11,62.3
+Sumatera Utara,2018,12,293.6
+Sumatera Utara,2019,1,120.1
+Sumatera Utara,2019,2,98.9
+Sumatera Utara,2019,3,150.7
+Sumatera Utara,2019,4,190.5
+Sumatera Utara,2019,5,172.4
+Sumatera Utara,2019,6,169.2
+Sumatera Utara,2019,7,89.8
+Sumatera Utara,2019,8,242.1
+Sumatera Utara,2019,9,52.9
+Sumatera Utara,2019,10,362.4
+Sumatera Utara,2019,11,83.7
+Sumatera Utara,2019,12,195.0
+Sumatera Utara,2020,1,139.9
+Sumatera Utara,2020,2,183.1
+Sumatera Utara,2020,3,130.6
+Sumatera Utara,2020,4,224.7
+Sumatera Utara,2020,5,220.8
+Sumatera Utara,2020,6,342.5
+Sumatera Utara,2020,7,368.9
+Sumatera Utara,2020,8,150.3
+Sumatera Utara,2020,9,187.1
+Sumatera Utara,2020,10,60.6
+Sumatera Utara,2020,11,76.0
+Sumatera Utara,2020,12,26.6
+Sumatera Utara,2021,1,341.1
+Sumatera Utara,2021,2,288.9
+Sumatera Utara,2021,3,322.0
+Sumatera Utara,2021,4,317.2
+Sumatera Utara,2021,5,484.3
+Sumatera Utara,2021,6,407.8
+Sumatera Utara,2021,7,165.8
+Sumatera Utara,2021,8,78.6
+Sumatera Utara,2021,9,109.7
+Sumatera Utara,2021,10,123.3
+Sumatera Utara,2021,11,59.0
+Sumatera Utara,2021,12,68.2
+Sumatera Utara,2022,1,44.1
+Sumatera Utara,2022,2,106.4
+Sumatera Utara,2022,3,614.0
+Sumatera Utara,2022,4,147.6
+Sumatera Utara,2022,5,216.4
+Sumatera Utara,2022,6,163.6
+Sumatera Utara,2022,7,137.7
+Sumatera Utara,2022,8,147.4
+Sumatera Utara,2022,9,121.0
+Sumatera Utara,2022,10,167.5
+Sumatera Utara,2022,11,109.5
+Sumatera Utara,2022,12,83.8
+Sumatera Utara,2023,1,198.2
+Sumatera Utara,2023,2,112.8
+Sumatera Utara,2023,3,199.6
+Sumatera Utara,2023,4,240.2
+Sumatera Utara,2023,5,162.3
+Sumatera Utara,2023,6,510.9
+Sumatera Utara,2023,7,158.2
+Sumatera Utara,2023,8,137.5
+Sumatera Utara,2023,9,110.3
+Sumatera Utara,2023,10,55.8
+Sumatera Utara,2023,11,39.4
+Sumatera Utara,2023,12,128.5
+Sumatera Utara,2024,1,74.8
+Sumatera Utara,2024,2,248.9
+Sumatera Utara,2024,3,320.6
+Sumatera Utara,2024,4,324.7
+Sumatera Utara,2024,5,372.5
+Sumatera Utara,2024,6,235.6
+Sumatera Utara,2024,7,403.7
+Sumatera Utara,2024,8,183.2
+Sumatera Utara,2024,9,201.3
+Sumatera Utara,2024,10,174.8
+Sumatera Utara,2024,11,99.5
+Sumatera Utara,2024,12,164.3
+Riau,2014,1,344.1
+Riau,2014,2,174.5
+Riau,2014,3,416.7
+Riau,2014,4,235.3
+Riau,2014,5,325.3
+Riau,2014,6,461.0
+Riau,2014,7,339.8
+Riau,2014,8,80.1
+Riau,2014,9,129.8
+Riau,2014,10,137.0
+Riau,2014,11,160.4
+Riau,2014,12,241.5
+Riau,2015,1,242.3
+Riau,2015,2,191.3
+Riau,2015,3,189.7
+Riau,2015,4,229.2
+Riau,2015,5,192.4
+Riau,2015,6,171.4
+Riau,2015,7,403.5
+Riau,2015,8,151.8
+Riau,2015,9,107.5
+Riau,2015,10,119.4
+Riau,2015,11,96.1
+Riau,2015,12,50.3
+Riau,2016,1,243.8
+Riau,2016,2,337.0
+Riau,2016,3,342.4
+Riau,2016,4,390.1
+Riau,2016,5,136.4
+Riau,2016,6,429.7
+Riau,2016,7,179.6
+Riau,2016,8,70.2
+Riau,2016,9,35.5
+Riau,2016,10,135.4
+Riau,2016,11,226.8
+Riau,2016,12,241.1
+Riau,2017,1,183.9
+Riau,2017,2,321.7
+Riau,2017,3,578.0
+Riau,2017,4,216.3
+Riau,2017,5,319.2
+Riau,2017,6,439.3
+Riau,2017,7,124.2
+Riau,2017,8,75.1
+Riau,2017,9,286.7
+Riau,2017,10,194.4
+Riau,2017,11,82.9
+Riau,2017,12,78.9
+Riau,2018,1,96.9
+Riau,2018,2,223.6
+Riau,2018,3,155.6
+Riau,2018,4,184.8
+Riau,2018,5,135.5
+Riau,2018,6,238.6
+Riau,2018,7,124.1
+Riau,2018,8,193.9
+Riau,2018,9,248.6
+Riau,2018,10,136.2
+Riau,2018,11,195.1
+Riau,2018,12,127.9
+Riau,2019,1,116.8
+Riau,2019,2,166.4
+Riau,2019,3,89.7
+Riau,2019,4,190.1
+Riau,2019,5,228.9
+Riau,2019,6,233.4
+Riau,2019,7,408.2
+Riau,2019,8,276.5
+Riau,2019,9,155.7
+Riau,2019,10,67.1
+Riau,2019,11,67.1
+Riau,2019,12,100.6
+Riau,2020,1,120.6
+Riau,2020,2,226.4
+Riau,2020,3,129.1
+Riau,2020,4,514.7
+Riau,2020,5,383.3
+Riau,2020,6,387.1
+Riau,2020,7,176.9
+Riau,2020,8,82.4
+Riau,2020,9,96.5
+Riau,2020,10,125.5
+Riau,2020,11,119.5
+Riau,2020,12,256.2
+Riau,2021,1,367.9
+Riau,2021,2,216.4
+Riau,2021,3,102.1
+Riau,2021,4,225.0
+Riau,2021,5,803.0
+Riau,2021,6,109.0
+Riau,2021,7,285.4
+Riau,2021,8,98.4
+Riau,2021,9,342.2
+Riau,2021,10,143.9
+Riau,2021,11,83.4
+Riau,2021,12,108.8
+Riau,2022,1,58.9
+Riau,2022,2,229.3
+Riau,2022,3,259.1
+Riau,2022,4,122.9
+Riau,2022,5,340.9
+Riau,2022,6,466.2
+Riau,2022,7,130.7
+Riau,2022,8,190.5
+Riau,2022,9,188.7
+Riau,2022,10,129.3
+Riau,2022,11,134.6
+Riau,2022,12,106.6
+Riau,2023,1,57.6
+Riau,2023,2,238.7
+Riau,2023,3,336.5
+Riau,2023,4,157.2
+Riau,2023,5,176.0
+Riau,2023,6,150.8
+Riau,2023,7,305.8
+Riau,2023,8,163.7
+Riau,2023,9,86.6
+Riau,2023,10,117.1
+Riau,2023,11,119.9
+Riau,2023,12,165.0
+Riau,2024,1,148.5
+Riau,2024,2,344.4
+Riau,2024,3,269.8
+Riau,2024,4,446.2
+Riau,2024,5,301.1
+Riau,2024,6,287.5
+Riau,2024,7,103.8
+Riau,2024,8,163.6
+Riau,2024,9,135.0
+Riau,2024,10,214.0
+Riau,2024,11,200.2
+Riau,2024,12,258.7
+Jambi,2014,1,162.9
+Jambi,2014,2,445.3
+Jambi,2014,3,449.7
+Jambi,2014,4,133.6
+Jambi,2014,5,644.6
+Jambi,2014,6,239.2
+Jambi,2014,7,256.4
+Jambi,2014,8,225.4
+Jambi,2014,9,204.0
+Jambi,2014,10,235.1
+Jambi,2014,11,148.1
+Jambi,2014,12,127.4
+Jambi,2015,1,100.6
+Jambi,2015,2,160.1
+Jambi,2015,3,434.6
+Jambi,2015,4,491.5
+Jambi,2015,5,266.0
+Jambi,2015,6,367.5
+Jambi,2015,7,158.4
+Jambi,2015,8,66.0
+Jambi,2015,9,67.8
+Jambi,2015,10,206.7
+Jambi,2015,11,45.1
+Jambi,2015,12,194.4
+Jambi,2016,1,194.2
+Jambi,2016,2,362.5
+Jambi,2016,3,288.4
+Jambi,2016,4,348.6
+Jambi,2016,5,365.8
+Jambi,2016,6,299.9
+Jambi,2016,7,212.8
+Jambi,2016,8,242.1
+Jambi,2016,9,131.7
+Jambi,2016,10,191.1
+Jambi,2016,11,133.3
+Jambi,2016,12,208.3
+Jambi,2017,1,116.1
+Jambi,2017,2,171.7
+Jambi,2017,3,121.0
+Jambi,2017,4,331.7
+Jambi,2017,5,385.0
+Jambi,2017,6,190.3
+Jambi,2017,7,218.2
+Jambi,2017,8,109.9
+Jambi,2017,9,250.0
+Jambi,2017,10,197.2
+Jambi,2017,11,123.7
+Jambi,2017,12,124.4
+Jambi,2018,1,68.5
+Jambi,2018,2,308.8
+Jambi,2018,3,171.8
+Jambi,2018,4,424.4
+Jambi,2018,5,144.4
+Jambi,2018,6,142.6
+Jambi,2018,7,108.7
+Jambi,2018,8,118.0
+Jambi,2018,9,424.9
+Jambi,2018,10,113.5
+Jambi,2018,11,172.1
+Jambi,2018,12,76.8
+Jambi,2019,1,116.5
+Jambi,2019,2,470.2
+Jambi,2019,3,254.2
+Jambi,2019,4,298.5
+Jambi,2019,5,406.6
+Jambi,2019,6,530.5
+Jambi,2019,7,47.6
+Jambi,2019,8,319.2
+Jambi,2019,9,283.5
+Jambi,2019,10,160.2
+Jambi,2019,11,107.8
+Jambi,2019,12,160.5
+Jambi,2020,1,91.2
+Jambi,2020,2,65.6
+Jambi,2020,3,293.3
+Jambi,2020,4,43.7
+Jambi,2020,5,244.1
+Jambi,2020,6,144.4
+Jambi,2020,7,184.8
+Jambi,2020,8,168.9
+Jambi,2020,9,75.3
+Jambi,2020,10,156.0
+Jambi,2020,11,225.8
+Jambi,2020,12,73.7
+Jambi,2021,1,87.6
+Jambi,2021,2,200.5
+Jambi,2021,3,86.4
+Jambi,2021,4,267.8
+Jambi,2021,5,550.7
+Jambi,2021,6,129.0
+Jambi,2021,7,441.4
+Jambi,2021,8,149.6
+Jambi,2021,9,130.0
+Jambi,2021,10,86.9
+Jambi,2021,11,182.0
+Jambi,2021,12,144.5
+Jambi,2022,1,139.4
+Jambi,2022,2,132.3
+Jambi,2022,3,304.0
+Jambi,2022,4,512.1
+Jambi,2022,5,278.5
+Jambi,2022,6,257.9
+Jambi,2022,7,87.5
+Jambi,2022,8,193.2
+Jambi,2022,9,427.7
+Jambi,2022,10,58.8
+Jambi,2022,11,147.8
+Jambi,2022,12,101.7
+Jambi,2023,1,66.5
+Jambi,2023,2,163.9
+Jambi,2023,3,666.1
+Jambi,2023,4,321.3
+Jambi,2023,5,360.8
+Jambi,2023,6,127.3
+Jambi,2023,7,348.8
+Jambi,2023,8,364.6
+Jambi,2023,9,288.7
+Jambi,2023,10,191.1
+Jambi,2023,11,75.6
+Jambi,2023,12,72.9
+Jambi,2024,1,50.6
+Jambi,2024,2,116.1
+Jambi,2024,3,308.8
+Jambi,2024,4,152.0
+Jambi,2024,5,540.4
+Jambi,2024,6,447.6
+Jambi,2024,7,374.1
+Jambi,2024,8,65.3
+Jambi,2024,9,168.9
+Jambi,2024,10,127.5
+Jambi,2024,11,214.5
+Jambi,2024,12,54.8
+Sumatera Selatan,2014,1,234.3
+Sumatera Selatan,2014,2,247.0
+Sumatera Selatan,2014,3,144.1
+Sumatera Selatan,2014,4,488.3
+Sumatera Selatan,2014,5,103.4
+Sumatera Selatan,2014,6,49.1
+Sumatera Selatan,2014,7,308.2
+Sumatera Selatan,2014,8,159.9
+Sumatera Selatan,2014,9,130.1
+Sumatera Selatan,2014,10,121.4
+Sumatera Selatan,2014,11,180.5
+Sumatera Selatan,2014,12,114.9
+Sumatera Selatan,2015,1,142.9
+Sumatera Selatan,2015,2,252.0
+Sumatera Selatan,2015,3,306.0
+Sumatera Selatan,2015,4,419.9
+Sumatera Selatan,2015,5,302.5
+Sumatera Selatan,2015,6,59.9
+Sumatera Selatan,2015,7,272.8
+Sumatera Selatan,2015,8,62.3
+Sumatera Selatan,2015,9,175.0
+Sumatera Selatan,2015,10,164.3
+Sumatera Selatan,2015,11,78.6
+Sumatera Selatan,2015,12,157.4
+Sumatera Selatan,2016,1,185.1
+Sumatera Selatan,2016,2,166.6
+Sumatera Selatan,2016,3,275.4
+Sumatera Selatan,2016,4,559.1
+Sumatera Selatan,2016,5,197.7
+Sumatera Selatan,2016,6,283.8
+Sumatera Selatan,2016,7,138.3
+Sumatera Selatan,2016,8,118.1
+Sumatera Selatan,2016,9,112.0
+Sumatera Selatan,2016,10,72.1
+Sumatera Selatan,2016,11,81.8
+Sumatera Selatan,2016,12,61.3
+Sumatera Selatan,2017,1,324.1
+Sumatera Selatan,2017,2,377.2
+Sumatera Selatan,2017,3,204.9
+Sumatera Selatan,2017,4,424.1
+Sumatera Selatan,2017,5,407.3
+Sumatera Selatan,2017,6,213.8
+Sumatera Selatan,2017,7,134.2
+Sumatera Selatan,2017,8,205.5
+Sumatera Selatan,2017,9,202.9
+Sumatera Selatan,2017,10,160.4
+Sumatera Selatan,2017,11,263.5
+Sumatera Selatan,2017,12,187.4
+Sumatera Selatan,2018,1,471.6
+Sumatera Selatan,2018,2,314.8
+Sumatera Selatan,2018,3,176.8
+Sumatera Selatan,2018,4,406.1
+Sumatera Selatan,2018,5,470.4
+Sumatera Selatan,2018,6,267.0
+Sumatera Selatan,2018,7,391.3
+Sumatera Selatan,2018,8,137.0
+Sumatera Selatan,2018,9,177.7
+Sumatera Selatan,2018,10,364.7
+Sumatera Selatan,2018,11,107.1
+Sumatera Selatan,2018,12,137.2
+Sumatera Selatan,2019,1,247.7
+Sumatera Selatan,2019,2,243.4
+Sumatera Selatan,2019,3,173.8
+Sumatera Selatan,2019,4,289.3
+Sumatera Selatan,2019,5,439.3
+Sumatera Selatan,2019,6,98.8
+Sumatera Selatan,2019,7,152.5
+Sumatera Selatan,2019,8,161.3
+Sumatera Selatan,2019,9,182.7
+Sumatera Selatan,2019,10,117.8
+Sumatera Selatan,2019,11,96.6
+Sumatera Selatan,2019,12,245.6
+Sumatera Selatan,2020,1,206.3
+Sumatera Selatan,2020,2,209.8
+Sumatera Selatan,2020,3,284.5
+Sumatera Selatan,2020,4,367.7
+Sumatera Selatan,2020,5,295.9
+Sumatera Selatan,2020,6,167.0
+Sumatera Selatan,2020,7,392.9
+Sumatera Selatan,2020,8,387.1
+Sumatera Selatan,2020,9,141.0
+Sumatera Selatan,2020,10,51.1
+Sumatera Selatan,2020,11,375.1
+Sumatera Selatan,2020,12,160.4
+Sumatera Selatan,2021,1,58.0
+Sumatera Selatan,2021,2,219.8
+Sumatera Selatan,2021,3,207.9
+Sumatera Selatan,2021,4,161.7
+Sumatera Selatan,2021,5,51.8
+Sumatera Selatan,2021,6,155.5
+Sumatera Selatan,2021,7,77.2
+Sumatera Selatan,2021,8,130.0
+Sumatera Selatan,2021,9,44.4
+Sumatera Selatan,2021,10,80.9
+Sumatera Selatan,2021,11,61.5
+Sumatera Selatan,2021,12,79.1
+Sumatera Selatan,2022,1,157.9
+Sumatera Selatan,2022,2,226.0
+Sumatera Selatan,2022,3,76.5
+Sumatera Selatan,2022,4,135.9
+Sumatera Selatan,2022,5,128.5
+Sumatera Selatan,2022,6,154.1
+Sumatera Selatan,2022,7,251.5
+Sumatera Selatan,2022,8,91.7
+Sumatera Selatan,2022,9,81.0
+Sumatera Selatan,2022,10,59.0
+Sumatera Selatan,2022,11,52.8
+Sumatera Selatan,2022,12,28.2
+Sumatera Selatan,2023,1,80.7
+Sumatera Selatan,2023,2,73.9
+Sumatera Selatan,2023,3,62.5
+Sumatera Selatan,2023,4,186.9
+Sumatera Selatan,2023,5,182.9
+Sumatera Selatan,2023,6,215.8
+Sumatera Selatan,2023,7,44.2
+Sumatera Selatan,2023,8,142.6
+Sumatera Selatan,2023,9,11.9
+Sumatera Selatan,2023,10,45.0
+Sumatera Selatan,2023,11,69.6
+Sumatera Selatan,2023,12,46.8
+Sumatera Selatan,2024,1,101.7
+Sumatera Selatan,2024,2,159.5
+Sumatera Selatan,2024,3,18.9
+Sumatera Selatan,2024,4,201.3
+Sumatera Selatan,2024,5,109.8
+Sumatera Selatan,2024,6,194.2
+Sumatera Selatan,2024,7,203.0
+Sumatera Selatan,2024,8,102.3
+Sumatera Selatan,2024,9,99.7
+Sumatera Selatan,2024,10,39.2
+Sumatera Selatan,2024,11,53.4
+Sumatera Selatan,2024,12,21.0
+Lampung,2014,1,90.9
+Lampung,2014,2,508.5
+Lampung,2014,3,345.1
+Lampung,2014,4,237.9
+Lampung,2014,5,250.6
+Lampung,2014,6,324.4
+Lampung,2014,7,395.9
+Lampung,2014,8,199.0
+Lampung,2014,9,362.3
+Lampung,2014,10,151.6
+Lampung,2014,11,82.4
+Lampung,2014,12,71.2
+Lampung,2015,1,324.5
+Lampung,2015,2,132.6
+Lampung,2015,3,399.8
+Lampung,2015,4,313.2
+Lampung,2015,5,120.9
+Lampung,2015,6,320.4
+Lampung,2015,7,293.3
+Lampung,2015,8,154.0
+Lampung,2015,9,110.7
+Lampung,2015,10,96.7
+Lampung,2015,11,179.2
+Lampung,2015,12,118.9
+Lampung,2016,1,63.9
+Lampung,2016,2,232.8
+Lampung,2016,3,84.3
+Lampung,2016,4,301.3
+Lampung,2016,5,162.7
+Lampung,2016,6,242.4
+Lampung,2016,7,127.2
+Lampung,2016,8,363.2
+Lampung,2016,9,164.4
+Lampung,2016,10,60.9
+Lampung,2016,11,114.9
+Lampung,2016,12,73.6
+Lampung,2017,1,168.7
+Lampung,2017,2,397.6
+Lampung,2017,3,330.9
+Lampung,2017,4,150.7
+Lampung,2017,5,128.3
+Lampung,2017,6,353.1
+Lampung,2017,7,488.9
+Lampung,2017,8,167.8
+Lampung,2017,9,232.8
+Lampung,2017,10,137.2
+Lampung,2017,11,137.5
+Lampung,2017,12,72.5
+Lampung,2018,1,168.0
+Lampung,2018,2,208.3
+Lampung,2018,3,67.6
+Lampung,2018,4,176.2
+Lampung,2018,5,211.2
+Lampung,2018,6,155.9
+Lampung,2018,7,195.6
+Lampung,2018,8,262.9
+Lampung,2018,9,198.5
+Lampung,2018,10,208.1
+Lampung,2018,11,165.9
+Lampung,2018,12,169.5
+Lampung,2019,1,359.7
+Lampung,2019,2,171.4
+Lampung,2019,3,262.4
+Lampung,2019,4,581.7
+Lampung,2019,5,216.6
+Lampung,2019,6,58.3
+Lampung,2019,7,100.8
+Lampung,2019,8,167.0
+Lampung,2019,9,78.0
+Lampung,2019,10,46.9
+Lampung,2019,11,156.7
+Lampung,2019,12,185.3
+Lampung,2020,1,49.4
+Lampung,2020,2,369.0
+Lampung,2020,3,692.9
+Lampung,2020,4,174.4
+Lampung,2020,5,362.4
+Lampung,2020,6,144.6
+Lampung,2020,7,238.0
+Lampung,2020,8,231.5
+Lampung,2020,9,124.5
+Lampung,2020,10,69.2
+Lampung,2020,11,78.4
+Lampung,2020,12,45.4
+Lampung,2021,1,188.7
+Lampung,2021,2,469.8
+Lampung,2021,3,120.9
+Lampung,2021,4,480.3
+Lampung,2021,5,241.3
+Lampung,2021,6,80.5
+Lampung,2021,7,335.4
+Lampung,2021,8,183.5
+Lampung,2021,9,69.3
+Lampung,2021,10,71.2
+Lampung,2021,11,76.2
+Lampung,2021,12,133.8
+Lampung,2022,1,199.8
+Lampung,2022,2,243.3
+Lampung,2022,3,383.3
+Lampung,2022,4,253.7
+Lampung,2022,5,336.2
+Lampung,2022,6,271.3
+Lampung,2022,7,688.4
+Lampung,2022,8,27.7
+Lampung,2022,9,62.2
+Lampung,2022,10,59.4
+Lampung,2022,11,101.9
+Lampung,2022,12,151.4
+Lampung,2023,1,158.9
+Lampung,2023,2,282.8
+Lampung,2023,3,363.6
+Lampung,2023,4,228.5
+Lampung,2023,5,415.0
+Lampung,2023,6,220.5
+Lampung,2023,7,252.3
+Lampung,2023,8,36.6
+Lampung,2023,9,121.4
+Lampung,2023,10,162.1
+Lampung,2023,11,18.8
+Lampung,2023,12,145.4
+Lampung,2024,1,98.1
+Lampung,2024,2,244.7
+Lampung,2024,3,226.8
+Lampung,2024,4,294.8
+Lampung,2024,5,180.8
+Lampung,2024,6,234.8
+Lampung,2024,7,113.1
+Lampung,2024,8,131.5
+Lampung,2024,9,140.9
+Lampung,2024,10,36.8
+Lampung,2024,11,94.5
+Lampung,2024,12,67.1
+Jawa Barat,2014,1,110.9
+Jawa Barat,2014,2,358.2
+Jawa Barat,2014,3,274.9
+Jawa Barat,2014,4,177.0
+Jawa Barat,2014,5,430.7
+Jawa Barat,2014,6,389.5
+Jawa Barat,2014,7,220.8
+Jawa Barat,2014,8,248.5
+Jawa Barat,2014,9,181.5
+Jawa Barat,2014,10,119.5
+Jawa Barat,2014,11,52.2
+Jawa Barat,2014,12,153.2
+Jawa Barat,2015,1,29.0
+Jawa Barat,2015,2,194.5
+Jawa Barat,2015,3,291.3
+Jawa Barat,2015,4,144.1
+Jawa Barat,2015,5,481.6
+Jawa Barat,2015,6,183.4
+Jawa Barat,2015,7,130.0
+Jawa Barat,2015,8,233.4
+Jawa Barat,2015,9,255.4
+Jawa Barat,2015,10,110.0
+Jawa Barat,2015,11,231.7
+Jawa Barat,2015,12,93.1
+Jawa Barat,2016,1,101.4
+Jawa Barat,2016,2,345.3
+Jawa Barat,2016,3,292.2
+Jawa Barat,2016,4,118.5
+Jawa Barat,2016,5,667.2
+Jawa Barat,2016,6,234.9
+Jawa Barat,2016,7,227.7
+Jawa Barat,2016,8,374.0
+Jawa Barat,2016,9,249.5
+Jawa Barat,2016,10,193.5
+Jawa Barat,2016,11,83.2
+Jawa Barat,2016,12,156.1
+Jawa Barat,2017,1,209.6
+Jawa Barat,2017,2,119.7
+Jawa Barat,2017,3,105.4
+Jawa Barat,2017,4,236.3
+Jawa Barat,2017,5,478.9
+Jawa Barat,2017,6,47.9
+Jawa Barat,2017,7,237.2
+Jawa Barat,2017,8,84.7
+Jawa Barat,2017,9,200.9
+Jawa Barat,2017,10,121.9
+Jawa Barat,2017,11,60.3
+Jawa Barat,2017,12,214.3
+Jawa Barat,2018,1,194.1
+Jawa Barat,2018,2,180.0
+Jawa Barat,2018,3,572.7
+Jawa Barat,2018,4,239.1
+Jawa Barat,2018,5,239.0
+Jawa Barat,2018,6,333.0
+Jawa Barat,2018,7,490.1
+Jawa Barat,2018,8,34.4
+Jawa Barat,2018,9,223.2
+Jawa Barat,2018,10,142.6
+Jawa Barat,2018,11,238.1
+Jawa Barat,2018,12,243.5
+Jawa Barat,2019,1,205.7
+Jawa Barat,2019,2,278.5
+Jawa Barat,2019,3,239.2
+Jawa Barat,2019,4,518.5
+Jawa Barat,2019,5,217.8
+Jawa Barat,2019,6,261.6
+Jawa Barat,2019,7,342.9
+Jawa Barat,2019,8,265.8
+Jawa Barat,2019,9,203.5
+Jawa Barat,2019,10,134.9
+Jawa Barat,2019,11,192.4
+Jawa Barat,2019,12,183.9
+Jawa Barat,2020,1,369.7
+Jawa Barat,2020,2,136.5
+Jawa Barat,2020,3,356.9
+Jawa Barat,2020,4,252.2
+Jawa Barat,2020,5,354.0
+Jawa Barat,2020,6,573.5
+Jawa Barat,2020,7,527.6
+Jawa Barat,2020,8,337.7
+Jawa Barat,2020,9,102.5
+Jawa Barat,2020,10,78.3
+Jawa Barat,2020,11,60.2
+Jawa Barat,2020,12,284.4
+Jawa Barat,2021,1,98.4
+Jawa Barat,2021,2,181.9
+Jawa Barat,2021,3,179.8
+Jawa Barat,2021,4,192.8
+Jawa Barat,2021,5,110.4
+Jawa Barat,2021,6,209.1
+Jawa Barat,2021,7,263.7
+Jawa Barat,2021,8,90.8
+Jawa Barat,2021,9,88.8
+Jawa Barat,2021,10,201.8
+Jawa Barat,2021,11,75.7
+Jawa Barat,2021,12,135.7
+Jawa Barat,2022,1,171.4
+Jawa Barat,2022,2,143.2
+Jawa Barat,2022,3,376.9
+Jawa Barat,2022,4,492.1
+Jawa Barat,2022,5,148.9
+Jawa Barat,2022,6,195.7
+Jawa Barat,2022,7,153.7
+Jawa Barat,2022,8,149.8
+Jawa Barat,2022,9,133.1
+Jawa Barat,2022,10,37.1
+Jawa Barat,2022,11,125.1
+Jawa Barat,2022,12,38.6
+Jawa Barat,2023,1,382.4
+Jawa Barat,2023,2,373.0
+Jawa Barat,2023,3,60.2
+Jawa Barat,2023,4,295.1
+Jawa Barat,2023,5,127.6
+Jawa Barat,2023,6,386.2
+Jawa Barat,2023,7,191.4
+Jawa Barat,2023,8,293.1
+Jawa Barat,2023,9,206.7
+Jawa Barat,2023,10,91.9
+Jawa Barat,2023,11,120.2
+Jawa Barat,2023,12,92.3
+Jawa Barat,2024,1,68.2
+Jawa Barat,2024,2,210.0
+Jawa Barat,2024,3,324.9
+Jawa Barat,2024,4,280.3
+Jawa Barat,2024,5,310.2
+Jawa Barat,2024,6,335.1
+Jawa Barat,2024,7,218.1
+Jawa Barat,2024,8,192.4
+Jawa Barat,2024,9,111.7
+Jawa Barat,2024,10,104.9
+Jawa Barat,2024,11,63.1
+Jawa Barat,2024,12,98.6
+Jawa Tengah,2014,1,91.8
+Jawa Tengah,2014,2,336.8
+Jawa Tengah,2014,3,292.1
+Jawa Tengah,2014,4,299.7
+Jawa Tengah,2014,5,380.0
+Jawa Tengah,2014,6,306.1
+Jawa Tengah,2014,7,203.7
+Jawa Tengah,2014,8,424.7
+Jawa Tengah,2014,9,228.6
+Jawa Tengah,2014,10,182.9
+Jawa Tengah,2014,11,101.6
+Jawa Tengah,2014,12,91.6
+Jawa Tengah,2015,1,238.5
+Jawa Tengah,2015,2,185.7
+Jawa Tengah,2015,3,214.4
+Jawa Tengah,2015,4,433.1
+Jawa Tengah,2015,5,639.6
+Jawa Tengah,2015,6,309.0
+Jawa Tengah,2015,7,68.1
+Jawa Tengah,2015,8,202.1
+Jawa Tengah,2015,9,45.7
+Jawa Tengah,2015,10,180.1
+Jawa Tengah,2015,11,188.2
+Jawa Tengah,2015,12,199.7
+Jawa Tengah,2016,1,623.7
+Jawa Tengah,2016,2,181.6
+Jawa Tengah,2016,3,493.0
+Jawa Tengah,2016,4,566.8
+Jawa Tengah,2016,5,371.5
+Jawa Tengah,2016,6,118.1
+Jawa Tengah,2016,7,420.4
+Jawa Tengah,2016,8,381.5
+Jawa Tengah,2016,9,65.0
+Jawa Tengah,2016,10,172.1
+Jawa Tengah,2016,11,131.7
+Jawa Tengah,2016,12,121.4
+Jawa Tengah,2017,1,78.8
+Jawa Tengah,2017,2,425.3
+Jawa Tengah,2017,3,199.9
+Jawa Tengah,2017,4,722.6
+Jawa Tengah,2017,5,307.6
+Jawa Tengah,2017,6,202.3
+Jawa Tengah,2017,7,188.5
+Jawa Tengah,2017,8,173.4
+Jawa Tengah,2017,9,113.3
+Jawa Tengah,2017,10,224.9
+Jawa Tengah,2017,11,113.9
+Jawa Tengah,2017,12,228.6
+Jawa Tengah,2018,1,365.4
+Jawa Tengah,2018,2,392.7
+Jawa Tengah,2018,3,366.2
+Jawa Tengah,2018,4,168.8
+Jawa Tengah,2018,5,525.2
+Jawa Tengah,2018,6,468.6
+Jawa Tengah,2018,7,464.3
+Jawa Tengah,2018,8,73.5
+Jawa Tengah,2018,9,212.5
+Jawa Tengah,2018,10,50.7
+Jawa Tengah,2018,11,174.9
+Jawa Tengah,2018,12,152.0
+Jawa Tengah,2019,1,131.4
+Jawa Tengah,2019,2,259.3
+Jawa Tengah,2019,3,237.9
+Jawa Tengah,2019,4,391.4
+Jawa Tengah,2019,5,360.0
+Jawa Tengah,2019,6,327.5
+Jawa Tengah,2019,7,206.8
+Jawa Tengah,2019,8,532.0
+Jawa Tengah,2019,9,154.3
+Jawa Tengah,2019,10,102.4
+Jawa Tengah,2019,11,98.0
+Jawa Tengah,2019,12,178.8
+Jawa Tengah,2020,1,741.6
+Jawa Tengah,2020,2,444.5
+Jawa Tengah,2020,3,252.3
+Jawa Tengah,2020,4,108.5
+Jawa Tengah,2020,5,221.8
+Jawa Tengah,2020,6,199.2
+Jawa Tengah,2020,7,82.3
+Jawa Tengah,2020,8,175.4
+Jawa Tengah,2020,9,174.9
+Jawa Tengah,2020,10,106.7
+Jawa Tengah,2020,11,198.7
+Jawa Tengah,2020,12,92.3
+Jawa Tengah,2021,1,97.7
+Jawa Tengah,2021,2,169.1
+Jawa Tengah,2021,3,162.2
+Jawa Tengah,2021,4,120.4
+Jawa Tengah,2021,5,198.3
+Jawa Tengah,2021,6,84.7
+Jawa Tengah,2021,7,71.2
+Jawa Tengah,2021,8,155.7
+Jawa Tengah,2021,9,91.7
+Jawa Tengah,2021,10,322.5
+Jawa Tengah,2021,11,74.9
+Jawa Tengah,2021,12,95.5
+Jawa Tengah,2022,1,234.5
+Jawa Tengah,2022,2,394.1
+Jawa Tengah,2022,3,477.4
+Jawa Tengah,2022,4,336.6
+Jawa Tengah,2022,5,322.0
+Jawa Tengah,2022,6,182.3
+Jawa Tengah,2022,7,248.3
+Jawa Tengah,2022,8,349.0
+Jawa Tengah,2022,9,129.0
+Jawa Tengah,2022,10,159.6
+Jawa Tengah,2022,11,193.4
+Jawa Tengah,2022,12,143.6
+Jawa Tengah,2023,1,274.8
+Jawa Tengah,2023,2,285.3
+Jawa Tengah,2023,3,138.7
+Jawa Tengah,2023,4,318.7
+Jawa Tengah,2023,5,386.0
+Jawa Tengah,2023,6,596.1
+Jawa Tengah,2023,7,161.4
+Jawa Tengah,2023,8,207.0
+Jawa Tengah,2023,9,103.0
+Jawa Tengah,2023,10,271.0
+Jawa Tengah,2023,11,218.0
+Jawa Tengah,2023,12,130.5
+Jawa Tengah,2024,1,31.5
+Jawa Tengah,2024,2,426.9
+Jawa Tengah,2024,3,103.6
+Jawa Tengah,2024,4,96.6
+Jawa Tengah,2024,5,540.8
+Jawa Tengah,2024,6,343.4
+Jawa Tengah,2024,7,287.3
+Jawa Tengah,2024,8,132.0
+Jawa Tengah,2024,9,47.2
+Jawa Tengah,2024,10,22.6
+Jawa Tengah,2024,11,153.2
+Jawa Tengah,2024,12,55.9
+Jawa Timur,2014,1,204.2
+Jawa Timur,2014,2,144.1
+Jawa Timur,2014,3,102.1
+Jawa Timur,2014,4,368.4
+Jawa Timur,2014,5,218.0
+Jawa Timur,2014,6,284.7
+Jawa Timur,2014,7,211.5
+Jawa Timur,2014,8,177.4
+Jawa Timur,2014,9,265.7
+Jawa Timur,2014,10,118.3
+Jawa Timur,2014,11,67.7
+Jawa Timur,2014,12,221.1
+Jawa Timur,2015,1,261.4
+Jawa Timur,2015,2,160.5
+Jawa Timur,2015,3,151.5
+Jawa Timur,2015,4,357.9
+Jawa Timur,2015,5,147.8
+Jawa Timur,2015,6,333.9
+Jawa Timur,2015,7,425.4
+Jawa Timur,2015,8,254.8
+Jawa Timur,2015,9,311.2
+Jawa Timur,2015,10,125.6
+Jawa Timur,2015,11,124.2
+Jawa Timur,2015,12,174.1
+Jawa Timur,2016,1,242.9
+Jawa Timur,2016,2,290.9
+Jawa Timur,2016,3,154.5
+Jawa Timur,2016,4,294.2
+Jawa Timur,2016,5,523.0
+Jawa Timur,2016,6,152.2
+Jawa Timur,2016,7,24.0
+Jawa Timur,2016,8,201.7
+Jawa Timur,2016,9,189.6
+Jawa Timur,2016,10,152.7
+Jawa Timur,2016,11,48.9
+Jawa Timur,2016,12,86.2
+Jawa Timur,2017,1,325.4
+Jawa Timur,2017,2,398.7
+Jawa Timur,2017,3,249.9
+Jawa Timur,2017,4,349.4
+Jawa Timur,2017,5,175.2
+Jawa Timur,2017,6,128.3
+Jawa Timur,2017,7,71.4
+Jawa Timur,2017,8,84.5
+Jawa Timur,2017,9,176.6
+Jawa Timur,2017,10,113.3
+Jawa Timur,2017,11,127.9
+Jawa Timur,2017,12,167.5
+Jawa Timur,2018,1,102.0
+Jawa Timur,2018,2,285.6
+Jawa Timur,2018,3,448.9
+Jawa Timur,2018,4,160.4
+Jawa Timur,2018,5,292.6
+Jawa Timur,2018,6,390.5
+Jawa Timur,2018,7,356.8
+Jawa Timur,2018,8,235.8
+Jawa Timur,2018,9,87.4
+Jawa Timur,2018,10,38.2
+Jawa Timur,2018,11,100.8
+Jawa Timur,2018,12,144.6
+Jawa Timur,2019,1,322.5
+Jawa Timur,2019,2,188.2
+Jawa Timur,2019,3,130.9
+Jawa Timur,2019,4,194.8
+Jawa Timur,2019,5,384.2
+Jawa Timur,2019,6,277.4
+Jawa Timur,2019,7,194.2
+Jawa Timur,2019,8,314.6
+Jawa Timur,2019,9,35.3
+Jawa Timur,2019,10,188.5
+Jawa Timur,2019,11,16.6
+Jawa Timur,2019,12,240.0
+Jawa Timur,2020,1,208.1
+Jawa Timur,2020,2,248.6
+Jawa Timur,2020,3,263.2
+Jawa Timur,2020,4,450.0
+Jawa Timur,2020,5,156.4
+Jawa Timur,2020,6,371.4
+Jawa Timur,2020,7,324.6
+Jawa Timur,2020,8,174.0
+Jawa Timur,2020,9,106.5
+Jawa Timur,2020,10,43.3
+Jawa Timur,2020,11,394.3
+Jawa Timur,2020,12,168.7
+Jawa Timur,2021,1,33.7
+Jawa Timur,2021,2,73.2
+Jawa Timur,2021,3,99.4
+Jawa Timur,2021,4,254.2
+Jawa Timur,2021,5,93.5
+Jawa Timur,2021,6,108.1
+Jawa Timur,2021,7,165.8
+Jawa Timur,2021,8,83.0
+Jawa Timur,2021,9,86.1
+Jawa Timur,2021,10,29.3
+Jawa Timur,2021,11,32.6
+Jawa Timur,2021,12,46.3
+Jawa Timur,2022,1,101.5
+Jawa Timur,2022,2,134.3
+Jawa Timur,2022,3,147.8
+Jawa Timur,2022,4,279.3
+Jawa Timur,2022,5,116.7
+Jawa Timur,2022,6,58.7
+Jawa Timur,2022,7,168.1
+Jawa Timur,2022,8,113.0
+Jawa Timur,2022,9,115.6
+Jawa Timur,2022,10,74.4
+Jawa Timur,2022,11,49.2
+Jawa Timur,2022,12,65.0
+Jawa Timur,2023,1,69.4
+Jawa Timur,2023,2,239.4
+Jawa Timur,2023,3,359.4
+Jawa Timur,2023,4,215.1
+Jawa Timur,2023,5,144.6
+Jawa Timur,2023,6,104.6
+Jawa Timur,2023,7,141.0
+Jawa Timur,2023,8,44.8
+Jawa Timur,2023,9,106.9
+Jawa Timur,2023,10,44.5
+Jawa Timur,2023,11,10.9
+Jawa Timur,2023,12,181.3
+Jawa Timur,2024,1,153.9
+Jawa Timur,2024,2,53.6
+Jawa Timur,2024,3,215.7
+Jawa Timur,2024,4,108.2
+Jawa Timur,2024,5,260.3
+Jawa Timur,2024,6,145.5
+Jawa Timur,2024,7,115.5
+Jawa Timur,2024,8,104.8
+Jawa Timur,2024,9,79.8
+Jawa Timur,2024,10,37.0
+Jawa Timur,2024,11,137.5
+Jawa Timur,2024,12,114.3
+Kalimantan Barat,2014,1,106.9
+Kalimantan Barat,2014,2,212.5
+Kalimantan Barat,2014,3,317.5
+Kalimantan Barat,2014,4,357.9
+Kalimantan Barat,2014,5,167.1
+Kalimantan Barat,2014,6,514.4
+Kalimantan Barat,2014,7,280.8
+Kalimantan Barat,2014,8,339.6
+Kalimantan Barat,2014,9,137.0
+Kalimantan Barat,2014,10,183.2
+Kalimantan Barat,2014,11,188.3
+Kalimantan Barat,2014,12,173.9
+Kalimantan Barat,2015,1,189.3
+Kalimantan Barat,2015,2,281.7
+Kalimantan Barat,2015,3,328.7
+Kalimantan Barat,2015,4,403.4
+Kalimantan Barat,2015,5,509.9
+Kalimantan Barat,2015,6,232.7
+Kalimantan Barat,2015,7,400.7
+Kalimantan Barat,2015,8,52.3
+Kalimantan Barat,2015,9,207.4
+Kalimantan Barat,2015,10,245.3
+Kalimantan Barat,2015,11,75.4
+Kalimantan Barat,2015,12,119.7
+Kalimantan Barat,2016,1,327.6
+Kalimantan Barat,2016,2,312.0
+Kalimantan Barat,2016,3,378.3
+Kalimantan Barat,2016,4,305.9
+Kalimantan Barat,2016,5,287.4
+Kalimantan Barat,2016,6,226.4
+Kalimantan Barat,2016,7,172.2
+Kalimantan Barat,2016,8,175.4
+Kalimantan Barat,2016,9,195.7
+Kalimantan Barat,2016,10,106.4
+Kalimantan Barat,2016,11,56.9
+Kalimantan Barat,2016,12,277.2
+Kalimantan Barat,2017,1,115.6
+Kalimantan Barat,2017,2,178.2
+Kalimantan Barat,2017,3,112.6
+Kalimantan Barat,2017,4,394.9
+Kalimantan Barat,2017,5,230.9
+Kalimantan Barat,2017,6,131.3
+Kalimantan Barat,2017,7,324.1
+Kalimantan Barat,2017,8,439.8
+Kalimantan Barat,2017,9,109.7
+Kalimantan Barat,2017,10,181.7
+Kalimantan Barat,2017,11,128.4
+Kalimantan Barat,2017,12,162.6
+Kalimantan Barat,2018,1,83.6
+Kalimantan Barat,2018,2,254.1
+Kalimantan Barat,2018,3,375.2
+Kalimantan Barat,2018,4,882.6
+Kalimantan Barat,2018,5,98.2
+Kalimantan Barat,2018,6,354.5
+Kalimantan Barat,2018,7,222.1
+Kalimantan Barat,2018,8,176.3
+Kalimantan Barat,2018,9,274.8
+Kalimantan Barat,2018,10,94.8
+Kalimantan Barat,2018,11,240.0
+Kalimantan Barat,2018,12,40.3
+Kalimantan Barat,2019,1,138.2
+Kalimantan Barat,2019,2,356.3
+Kalimantan Barat,2019,3,290.9
+Kalimantan Barat,2019,4,234.8
+Kalimantan Barat,2019,5,255.4
+Kalimantan Barat,2019,6,325.2
+Kalimantan Barat,2019,7,130.1
+Kalimantan Barat,2019,8,389.8
+Kalimantan Barat,2019,9,143.2
+Kalimantan Barat,2019,10,118.8
+Kalimantan Barat,2019,11,129.8
+Kalimantan Barat,2019,12,64.9
+Kalimantan Barat,2020,1,185.1
+Kalimantan Barat,2020,2,617.5
+Kalimantan Barat,2020,3,249.2
+Kalimantan Barat,2020,4,376.5
+Kalimantan Barat,2020,5,501.5
+Kalimantan Barat,2020,6,500.8
+Kalimantan Barat,2020,7,227.5
+Kalimantan Barat,2020,8,174.6
+Kalimantan Barat,2020,9,231.9
+Kalimantan Barat,2020,10,81.4
+Kalimantan Barat,2020,11,209.4
+Kalimantan Barat,2020,12,251.3
+Kalimantan Barat,2021,1,256.2
+Kalimantan Barat,2021,2,275.6
+Kalimantan Barat,2021,3,361.7
+Kalimantan Barat,2021,4,475.2
+Kalimantan Barat,2021,5,395.0
+Kalimantan Barat,2021,6,187.0
+Kalimantan Barat,2021,7,287.9
+Kalimantan Barat,2021,8,96.8
+Kalimantan Barat,2021,9,82.1
+Kalimantan Barat,2021,10,258.4
+Kalimantan Barat,2021,11,58.9
+Kalimantan Barat,2021,12,266.0
+Kalimantan Barat,2022,1,88.9
+Kalimantan Barat,2022,2,207.0
+Kalimantan Barat,2022,3,255.6
+Kalimantan Barat,2022,4,141.5
+Kalimantan Barat,2022,5,446.0
+Kalimantan Barat,2022,6,115.5
+Kalimantan Barat,2022,7,96.9
+Kalimantan Barat,2022,8,86.5
+Kalimantan Barat,2022,9,39.2
+Kalimantan Barat,2022,10,197.5
+Kalimantan Barat,2022,11,81.0
+Kalimantan Barat,2022,12,128.5
+Kalimantan Barat,2023,1,152.6
+Kalimantan Barat,2023,2,172.7
+Kalimantan Barat,2023,3,136.6
+Kalimantan Barat,2023,4,250.0
+Kalimantan Barat,2023,5,309.7
+Kalimantan Barat,2023,6,127.9
+Kalimantan Barat,2023,7,152.3
+Kalimantan Barat,2023,8,319.8
+Kalimantan Barat,2023,9,107.2
+Kalimantan Barat,2023,10,156.9
+Kalimantan Barat,2023,11,8.6
+Kalimantan Barat,2023,12,195.5
+Kalimantan Barat,2024,1,57.8
+Kalimantan Barat,2024,2,294.8
+Kalimantan Barat,2024,3,401.4
+Kalimantan Barat,2024,4,425.8
+Kalimantan Barat,2024,5,273.2
+Kalimantan Barat,2024,6,111.6
+Kalimantan Barat,2024,7,260.4
+Kalimantan Barat,2024,8,145.8
+Kalimantan Barat,2024,9,129.2
+Kalimantan Barat,2024,10,79.9
+Kalimantan Barat,2024,11,99.2
+Kalimantan Barat,2024,12,134.1
+Kalimantan Selatan,2014,1,97.4
+Kalimantan Selatan,2014,2,64.6
+Kalimantan Selatan,2014,3,234.3
+Kalimantan Selatan,2014,4,229.4
+Kalimantan Selatan,2014,5,332.6
+Kalimantan Selatan,2014,6,161.7
+Kalimantan Selatan,2014,7,272.3
+Kalimantan Selatan,2014,8,175.2
+Kalimantan Selatan,2014,9,175.5
+Kalimantan Selatan,2014,10,157.9
+Kalimantan Selatan,2014,11,69.6
+Kalimantan Selatan,2014,12,160.3
+Kalimantan Selatan,2015,1,265.5
+Kalimantan Selatan,2015,2,239.4
+Kalimantan Selatan,2015,3,274.0
+Kalimantan Selatan,2015,4,171.4
+Kalimantan Selatan,2015,5,282.3
+Kalimantan Selatan,2015,6,131.4
+Kalimantan Selatan,2015,7,356.6
+Kalimantan Selatan,2015,8,122.3
+Kalimantan Selatan,2015,9,91.7
+Kalimantan Selatan,2015,10,60.2
+Kalimantan Selatan,2015,11,71.8
+Kalimantan Selatan,2015,12,116.8
+Kalimantan Selatan,2016,1,291.8
+Kalimantan Selatan,2016,2,134.7
+Kalimantan Selatan,2016,3,544.3
+Kalimantan Selatan,2016,4,449.1
+Kalimantan Selatan,2016,5,572.5
+Kalimantan Selatan,2016,6,393.6
+Kalimantan Selatan,2016,7,92.6
+Kalimantan Selatan,2016,8,295.6
+Kalimantan Selatan,2016,9,63.5
+Kalimantan Selatan,2016,10,70.1
+Kalimantan Selatan,2016,11,83.0
+Kalimantan Selatan,2016,12,106.1
+Kalimantan Selatan,2017,1,245.6
+Kalimantan Selatan,2017,2,279.2
+Kalimantan Selatan,2017,3,254.5
+Kalimantan Selatan,2017,4,327.8
+Kalimantan Selatan,2017,5,346.2
+Kalimantan Selatan,2017,6,292.2
+Kalimantan Selatan,2017,7,196.3
+Kalimantan Selatan,2017,8,113.8
+Kalimantan Selatan,2017,9,30.1
+Kalimantan Selatan,2017,10,187.0
+Kalimantan Selatan,2017,11,72.9
+Kalimantan Selatan,2017,12,107.6
+Kalimantan Selatan,2018,1,105.4
+Kalimantan Selatan,2018,2,223.8
+Kalimantan Selatan,2018,3,346.7
+Kalimantan Selatan,2018,4,180.5
+Kalimantan Selatan,2018,5,324.8
+Kalimantan Selatan,2018,6,222.6
+Kalimantan Selatan,2018,7,361.6
+Kalimantan Selatan,2018,8,209.9
+Kalimantan Selatan,2018,9,44.1
+Kalimantan Selatan,2018,10,156.7
+Kalimantan Selatan,2018,11,112.8
+Kalimantan Selatan,2018,12,93.9
+Kalimantan Selatan,2019,1,92.9
+Kalimantan Selatan,2019,2,277.7
+Kalimantan Selatan,2019,3,396.2
+Kalimantan Selatan,2019,4,266.3
+Kalimantan Selatan,2019,5,237.0
+Kalimantan Selatan,2019,6,185.8
+Kalimantan Selatan,2019,7,155.2
+Kalimantan Selatan,2019,8,145.2
+Kalimantan Selatan,2019,9,250.2
+Kalimantan Selatan,2019,10,44.7
+Kalimantan Selatan,2019,11,107.3
+Kalimantan Selatan,2019,12,125.7
+Kalimantan Selatan,2020,1,194.7
+Kalimantan Selatan,2020,2,108.9
+Kalimantan Selatan,2020,3,238.9
+Kalimantan Selatan,2020,4,358.2
+Kalimantan Selatan,2020,5,347.9
+Kalimantan Selatan,2020,6,225.6
+Kalimantan Selatan,2020,7,147.4
+Kalimantan Selatan,2020,8,319.5
+Kalimantan Selatan,2020,9,70.2
+Kalimantan Selatan,2020,10,242.1
+Kalimantan Selatan,2020,11,115.1
+Kalimantan Selatan,2020,12,140.3
+Kalimantan Selatan,2021,1,260.2
+Kalimantan Selatan,2021,2,322.6
+Kalimantan Selatan,2021,3,278.6
+Kalimantan Selatan,2021,4,303.1
+Kalimantan Selatan,2021,5,166.2
+Kalimantan Selatan,2021,6,260.7
+Kalimantan Selatan,2021,7,166.0
+Kalimantan Selatan,2021,8,322.1
+Kalimantan Selatan,2021,9,268.6
+Kalimantan Selatan,2021,10,65.3
+Kalimantan Selatan,2021,11,54.5
+Kalimantan Selatan,2021,12,137.3
+Kalimantan Selatan,2022,1,319.3
+Kalimantan Selatan,2022,2,154.4
+Kalimantan Selatan,2022,3,714.2
+Kalimantan Selatan,2022,4,114.8
+Kalimantan Selatan,2022,5,217.0
+Kalimantan Selatan,2022,6,151.9
+Kalimantan Selatan,2022,7,249.7
+Kalimantan Selatan,2022,8,136.6
+Kalimantan Selatan,2022,9,290.3
+Kalimantan Selatan,2022,10,92.7
+Kalimantan Selatan,2022,11,159.2
+Kalimantan Selatan,2022,12,80.8
+Kalimantan Selatan,2023,1,138.3
+Kalimantan Selatan,2023,2,63.2
+Kalimantan Selatan,2023,3,539.6
+Kalimantan Selatan,2023,4,223.8
+Kalimantan Selatan,2023,5,473.0
+Kalimantan Selatan,2023,6,116.0
+Kalimantan Selatan,2023,7,106.3
+Kalimantan Selatan,2023,8,95.1
+Kalimantan Selatan,2023,9,108.5
+Kalimantan Selatan,2023,10,204.0
+Kalimantan Selatan,2023,11,82.0
+Kalimantan Selatan,2023,12,191.2
+Kalimantan Selatan,2024,1,359.9
+Kalimantan Selatan,2024,2,163.6
+Kalimantan Selatan,2024,3,113.9
+Kalimantan Selatan,2024,4,135.4
+Kalimantan Selatan,2024,5,425.0
+Kalimantan Selatan,2024,6,204.1
+Kalimantan Selatan,2024,7,94.0
+Kalimantan Selatan,2024,8,557.8
+Kalimantan Selatan,2024,9,261.6
+Kalimantan Selatan,2024,10,75.3
+Kalimantan Selatan,2024,11,273.6
+Kalimantan Selatan,2024,12,431.4
+Sulawesi Selatan,2014,1,234.6
+Sulawesi Selatan,2014,2,358.1
+Sulawesi Selatan,2014,3,195.9
+Sulawesi Selatan,2014,4,336.3
+Sulawesi Selatan,2014,5,136.7
+Sulawesi Selatan,2014,6,189.3
+Sulawesi Selatan,2014,7,186.4
+Sulawesi Selatan,2014,8,198.5
+Sulawesi Selatan,2014,9,197.5
+Sulawesi Selatan,2014,10,63.1
+Sulawesi Selatan,2014,11,220.9
+Sulawesi Selatan,2014,12,172.7
+Sulawesi Selatan,2015,1,277.0
+Sulawesi Selatan,2015,2,344.5
+Sulawesi Selatan,2015,3,150.8
+Sulawesi Selatan,2015,4,541.0
+Sulawesi Selatan,2015,5,197.8
+Sulawesi Selatan,2015,6,242.5
+Sulawesi Selatan,2015,7,196.9
+Sulawesi Selatan,2015,8,382.6
+Sulawesi Selatan,2015,9,76.6
+Sulawesi Selatan,2015,10,273.4
+Sulawesi Selatan,2015,11,243.2
+Sulawesi Selatan,2015,12,64.6
+Sulawesi Selatan,2016,1,138.3
+Sulawesi Selatan,2016,2,154.7
+Sulawesi Selatan,2016,3,355.5
+Sulawesi Selatan,2016,4,541.9
+Sulawesi Selatan,2016,5,196.9
+Sulawesi Selatan,2016,6,105.7
+Sulawesi Selatan,2016,7,321.6
+Sulawesi Selatan,2016,8,158.2
+Sulawesi Selatan,2016,9,57.9
+Sulawesi Selatan,2016,10,154.4
+Sulawesi Selatan,2016,11,122.7
+Sulawesi Selatan,2016,12,74.1
+Sulawesi Selatan,2017,1,151.7
+Sulawesi Selatan,2017,2,494.2
+Sulawesi Selatan,2017,3,48.7
+Sulawesi Selatan,2017,4,171.2
+Sulawesi Selatan,2017,5,122.0
+Sulawesi Selatan,2017,6,225.3
+Sulawesi Selatan,2017,7,252.6
+Sulawesi Selatan,2017,8,141.9
+Sulawesi Selatan,2017,9,127.4
+Sulawesi Selatan,2017,10,134.9
+Sulawesi Selatan,2017,11,91.2
+Sulawesi Selatan,2017,12,409.9
+Sulawesi Selatan,2018,1,210.3
+Sulawesi Selatan,2018,2,107.0
+Sulawesi Selatan,2018,3,244.8
+Sulawesi Selatan,2018,4,419.3
+Sulawesi Selatan,2018,5,424.8
+Sulawesi Selatan,2018,6,337.4
+Sulawesi Selatan,2018,7,249.5
+Sulawesi Selatan,2018,8,88.4
+Sulawesi Selatan,2018,9,151.5
+Sulawesi Selatan,2018,10,112.6
+Sulawesi Selatan,2018,11,82.3
+Sulawesi Selatan,2018,12,146.0
+Sulawesi Selatan,2019,1,310.6
+Sulawesi Selatan,2019,2,88.7
+Sulawesi Selatan,2019,3,149.7
+Sulawesi Selatan,2019,4,28.0
+Sulawesi Selatan,2019,5,407.1
+Sulawesi Selatan,2019,6,133.8
+Sulawesi Selatan,2019,7,405.4
+Sulawesi Selatan,2019,8,132.6
+Sulawesi Selatan,2019,9,163.2
+Sulawesi Selatan,2019,10,167.6
+Sulawesi Selatan,2019,11,118.6
+Sulawesi Selatan,2019,12,255.2
+Sulawesi Selatan,2020,1,213.9
+Sulawesi Selatan,2020,2,249.0
+Sulawesi Selatan,2020,3,117.6
+Sulawesi Selatan,2020,4,677.8
+Sulawesi Selatan,2020,5,437.5
+Sulawesi Selatan,2020,6,144.3
+Sulawesi Selatan,2020,7,107.0
+Sulawesi Selatan,2020,8,121.7
+Sulawesi Selatan,2020,9,110.0
+Sulawesi Selatan,2020,10,121.0
+Sulawesi Selatan,2020,11,215.3
+Sulawesi Selatan,2020,12,254.0
+Sulawesi Selatan,2021,1,307.1
+Sulawesi Selatan,2021,2,67.3
+Sulawesi Selatan,2021,3,537.0
+Sulawesi Selatan,2021,4,489.4
+Sulawesi Selatan,2021,5,380.1
+Sulawesi Selatan,2021,6,231.5
+Sulawesi Selatan,2021,7,297.1
+Sulawesi Selatan,2021,8,63.0
+Sulawesi Selatan,2021,9,160.0
+Sulawesi Selatan,2021,10,189.4
+Sulawesi Selatan,2021,11,142.0
+Sulawesi Selatan,2021,12,123.2
+Sulawesi Selatan,2022,1,372.9
+Sulawesi Selatan,2022,2,611.5
+Sulawesi Selatan,2022,3,340.3
+Sulawesi Selatan,2022,4,472.9
+Sulawesi Selatan,2022,5,280.3
+Sulawesi Selatan,2022,6,208.7
+Sulawesi Selatan,2022,7,378.5
+Sulawesi Selatan,2022,8,364.1
+Sulawesi Selatan,2022,9,88.8
+Sulawesi Selatan,2022,10,67.2
+Sulawesi Selatan,2022,11,92.8
+Sulawesi Selatan,2022,12,94.8
+Sulawesi Selatan,2023,1,386.7
+Sulawesi Selatan,2023,2,403.3
+Sulawesi Selatan,2023,3,190.5
+Sulawesi Selatan,2023,4,341.0
+Sulawesi Selatan,2023,5,161.7
+Sulawesi Selatan,2023,6,252.5
+Sulawesi Selatan,2023,7,128.3
+Sulawesi Selatan,2023,8,133.7
+Sulawesi Selatan,2023,9,71.6
+Sulawesi Selatan,2023,10,219.8
+Sulawesi Selatan,2023,11,140.5
+Sulawesi Selatan,2023,12,174.0
+Sulawesi Selatan,2024,1,139.7
+Sulawesi Selatan,2024,2,184.2
+Sulawesi Selatan,2024,3,283.4
+Sulawesi Selatan,2024,4,724.6
+Sulawesi Selatan,2024,5,294.7
+Sulawesi Selatan,2024,6,525.5
+Sulawesi Selatan,2024,7,199.2
+Sulawesi Selatan,2024,8,160.7
+Sulawesi Selatan,2024,9,226.2
+Sulawesi Selatan,2024,10,177.0
+Sulawesi Selatan,2024,11,81.6
+Sulawesi Selatan,2024,12,176.2
+Nusa Tenggara Timur,2014,1,255.0
+Nusa Tenggara Timur,2014,2,174.8
+Nusa Tenggara Timur,2014,3,530.2
+Nusa Tenggara Timur,2014,4,166.1
+Nusa Tenggara Timur,2014,5,177.9
+Nusa Tenggara Timur,2014,6,570.9
+Nusa Tenggara Timur,2014,7,533.4
+Nusa Tenggara Timur,2014,8,127.6
+Nusa Tenggara Timur,2014,9,105.6
+Nusa Tenggara Timur,2014,10,131.4
+Nusa Tenggara Timur,2014,11,79.3
+Nusa Tenggara Timur,2014,12,65.3
+Nusa Tenggara Timur,2015,1,86.9
+Nusa Tenggara Timur,2015,2,259.1
+Nusa Tenggara Timur,2015,3,281.7
+Nusa Tenggara Timur,2015,4,466.5
+Nusa Tenggara Timur,2015,5,582.1
+Nusa Tenggara Timur,2015,6,362.5
+Nusa Tenggara Timur,2015,7,120.0
+Nusa Tenggara Timur,2015,8,51.6
+Nusa Tenggara Timur,2015,9,133.1
+Nusa Tenggara Timur,2015,10,101.4
+Nusa Tenggara Timur,2015,11,81.6
+Nusa Tenggara Timur,2015,12,189.0
+Nusa Tenggara Timur,2016,1,255.3
+Nusa Tenggara Timur,2016,2,254.5
+Nusa Tenggara Timur,2016,3,751.2
+Nusa Tenggara Timur,2016,4,128.0
+Nusa Tenggara Timur,2016,5,243.7
+Nusa Tenggara Timur,2016,6,276.9
+Nusa Tenggara Timur,2016,7,169.0
+Nusa Tenggara Timur,2016,8,126.8
+Nusa Tenggara Timur,2016,9,230.7
+Nusa Tenggara Timur,2016,10,88.3
+Nusa Tenggara Timur,2016,11,84.8
+Nusa Tenggara Timur,2016,12,195.5
+Nusa Tenggara Timur,2017,1,250.8
+Nusa Tenggara Timur,2017,2,92.4
+Nusa Tenggara Timur,2017,3,493.5
+Nusa Tenggara Timur,2017,4,655.1
+Nusa Tenggara Timur,2017,5,99.3
+Nusa Tenggara Timur,2017,6,403.7
+Nusa Tenggara Timur,2017,7,239.1
+Nusa Tenggara Timur,2017,8,182.7
+Nusa Tenggara Timur,2017,9,280.8
+Nusa Tenggara Timur,2017,10,146.7
+Nusa Tenggara Timur,2017,11,153.2
+Nusa Tenggara Timur,2017,12,114.5
+Nusa Tenggara Timur,2018,1,344.9
+Nusa Tenggara Timur,2018,2,90.3
+Nusa Tenggara Timur,2018,3,458.7
+Nusa Tenggara Timur,2018,4,181.3
+Nusa Tenggara Timur,2018,5,276.2
+Nusa Tenggara Timur,2018,6,159.5
+Nusa Tenggara Timur,2018,7,173.9
+Nusa Tenggara Timur,2018,8,106.3
+Nusa Tenggara Timur,2018,9,138.6
+Nusa Tenggara Timur,2018,10,214.5
+Nusa Tenggara Timur,2018,11,106.9
+Nusa Tenggara Timur,2018,12,55.5
+Nusa Tenggara Timur,2019,1,244.6
+Nusa Tenggara Timur,2019,2,157.5
+Nusa Tenggara Timur,2019,3,180.9
+Nusa Tenggara Timur,2019,4,280.0
+Nusa Tenggara Timur,2019,5,64.7
+Nusa Tenggara Timur,2019,6,206.7
+Nusa Tenggara Timur,2019,7,384.8
+Nusa Tenggara Timur,2019,8,210.4
+Nusa Tenggara Timur,2019,9,157.5
+Nusa Tenggara Timur,2019,10,122.7
+Nusa Tenggara Timur,2019,11,228.8
+Nusa Tenggara Timur,2019,12,106.6
+Nusa Tenggara Timur,2020,1,161.8
+Nusa Tenggara Timur,2020,2,51.4
+Nusa Tenggara Timur,2020,3,272.9
+Nusa Tenggara Timur,2020,4,351.4
+Nusa Tenggara Timur,2020,5,214.6
+Nusa Tenggara Timur,2020,6,329.9
+Nusa Tenggara Timur,2020,7,177.7
+Nusa Tenggara Timur,2020,8,206.3
+Nusa Tenggara Timur,2020,9,168.2
+Nusa Tenggara Timur,2020,10,86.2
+Nusa Tenggara Timur,2020,11,119.1
+Nusa Tenggara Timur,2020,12,139.1
+Nusa Tenggara Timur,2021,1,98.3
+Nusa Tenggara Timur,2021,2,248.0
+Nusa Tenggara Timur,2021,3,146.3
+Nusa Tenggara Timur,2021,4,279.5
+Nusa Tenggara Timur,2021,5,86.8
+Nusa Tenggara Timur,2021,6,182.4
+Nusa Tenggara Timur,2021,7,168.1
+Nusa Tenggara Timur,2021,8,38.9
+Nusa Tenggara Timur,2021,9,113.5
+Nusa Tenggara Timur,2021,10,20.3
+Nusa Tenggara Timur,2021,11,54.3
+Nusa Tenggara Timur,2021,12,81.4
+Nusa Tenggara Timur,2022,1,219.7
+Nusa Tenggara Timur,2022,2,155.4
+Nusa Tenggara Timur,2022,3,110.8
+Nusa Tenggara Timur,2022,4,246.2
+Nusa Tenggara Timur,2022,5,61.3
+Nusa Tenggara Timur,2022,6,73.6
+Nusa Tenggara Timur,2022,7,38.3
+Nusa Tenggara Timur,2022,8,110.6
+Nusa Tenggara Timur,2022,9,65.7
+Nusa Tenggara Timur,2022,10,73.8
+Nusa Tenggara Timur,2022,11,36.5
+Nusa Tenggara Timur,2022,12,138.4
+Nusa Tenggara Timur,2023,1,171.4
+Nusa Tenggara Timur,2023,2,49.3
+Nusa Tenggara Timur,2023,3,87.4
+Nusa Tenggara Timur,2023,4,280.8
+Nusa Tenggara Timur,2023,5,115.4
+Nusa Tenggara Timur,2023,6,74.9
+Nusa Tenggara Timur,2023,7,126.4
+Nusa Tenggara Timur,2023,8,71.8
+Nusa Tenggara Timur,2023,9,42.0
+Nusa Tenggara Timur,2023,10,152.5
+Nusa Tenggara Timur,2023,11,24.9
+Nusa Tenggara Timur,2023,12,72.5
+Nusa Tenggara Timur,2024,1,154.5
+Nusa Tenggara Timur,2024,2,212.4
+Nusa Tenggara Timur,2024,3,208.3
+Nusa Tenggara Timur,2024,4,229.4
+Nusa Tenggara Timur,2024,5,216.6
+Nusa Tenggara Timur,2024,6,153.8
+Nusa Tenggara Timur,2024,7,71.4
+Nusa Tenggara Timur,2024,8,74.0
+Nusa Tenggara Timur,2024,9,46.4
+Nusa Tenggara Timur,2024,10,75.5
+Nusa Tenggara Timur,2024,11,46.8
+Nusa Tenggara Timur,2024,12,73.6
+Maluku,2014,1,18.8
+Maluku,2014,2,280.8
+Maluku,2014,3,234.2
+Maluku,2014,4,212.7
+Maluku,2014,5,315.7
+Maluku,2014,6,264.6
+Maluku,2014,7,244.8
+Maluku,2014,8,231.4
+Maluku,2014,9,114.0
+Maluku,2014,10,49.8
+Maluku,2014,11,53.3
+Maluku,2014,12,86.1
+Maluku,2015,1,358.2
+Maluku,2015,2,211.9
+Maluku,2015,3,344.5
+Maluku,2015,4,217.0
+Maluku,2015,5,255.6
+Maluku,2015,6,166.0
+Maluku,2015,7,289.8
+Maluku,2015,8,166.3
+Maluku,2015,9,166.7
+Maluku,2015,10,23.8
+Maluku,2015,11,150.7
+Maluku,2015,12,73.1
+Maluku,2016,1,112.5
+Maluku,2016,2,329.4
+Maluku,2016,3,452.4
+Maluku,2016,4,278.3
+Maluku,2016,5,458.9
+Maluku,2016,6,187.3
+Maluku,2016,7,178.1
+Maluku,2016,8,361.4
+Maluku,2016,9,38.2
+Maluku,2016,10,117.8
+Maluku,2016,11,99.7
+Maluku,2016,12,138.9
+Maluku,2017,1,179.8
+Maluku,2017,2,234.1
+Maluku,2017,3,247.5
+Maluku,2017,4,292.4
+Maluku,2017,5,363.7
+Maluku,2017,6,599.1
+Maluku,2017,7,183.4
+Maluku,2017,8,179.7
+Maluku,2017,9,132.0
+Maluku,2017,10,148.3
+Maluku,2017,11,42.8
+Maluku,2017,12,70.6
+Maluku,2018,1,389.1
+Maluku,2018,2,254.6
+Maluku,2018,3,321.3
+Maluku,2018,4,747.2
+Maluku,2018,5,334.5
+Maluku,2018,6,198.3
+Maluku,2018,7,52.2
+Maluku,2018,8,174.6
+Maluku,2018,9,123.9
+Maluku,2018,10,137.0
+Maluku,2018,11,165.7
+Maluku,2018,12,161.7
+Maluku,2019,1,286.8
+Maluku,2019,2,232.8
+Maluku,2019,3,110.0
+Maluku,2019,4,230.4
+Maluku,2019,5,247.7
+Maluku,2019,6,271.3
+Maluku,2019,7,374.7
+Maluku,2019,8,187.9
+Maluku,2019,9,120.0
+Maluku,2019,10,274.4
+Maluku,2019,11,64.1
+Maluku,2019,12,143.2
+Maluku,2020,1,127.6
+Maluku,2020,2,256.1
+Maluku,2020,3,482.8
+Maluku,2020,4,375.2
+Maluku,2020,5,325.5
+Maluku,2020,6,255.3
+Maluku,2020,7,368.4
+Maluku,2020,8,282.0
+Maluku,2020,9,121.9
+Maluku,2020,10,259.1
+Maluku,2020,11,73.3
+Maluku,2020,12,337.1
+Maluku,2021,1,292.7
+Maluku,2021,2,105.2
+Maluku,2021,3,194.5
+Maluku,2021,4,305.1
+Maluku,2021,5,122.4
+Maluku,2021,6,379.7
+Maluku,2021,7,217.1
+Maluku,2021,8,292.0
+Maluku,2021,9,172.4
+Maluku,2021,10,81.7
+Maluku,2021,11,78.5
+Maluku,2021,12,35.4
+Maluku,2022,1,483.3
+Maluku,2022,2,287.7
+Maluku,2022,3,144.8
+Maluku,2022,4,258.2
+Maluku,2022,5,467.6
+Maluku,2022,6,268.3
+Maluku,2022,7,102.7
+Maluku,2022,8,281.0
+Maluku,2022,9,56.5
+Maluku,2022,10,142.3
+Maluku,2022,11,132.9
+Maluku,2022,12,122.6
+Maluku,2023,1,168.1
+Maluku,2023,2,183.3
+Maluku,2023,3,368.9
+Maluku,2023,4,138.0
+Maluku,2023,5,215.1
+Maluku,2023,6,506.0
+Maluku,2023,7,586.0
+Maluku,2023,8,178.6
+Maluku,2023,9,132.4
+Maluku,2023,10,52.2
+Maluku,2023,11,72.5
+Maluku,2023,12,36.7
+Maluku,2024,1,69.7
+Maluku,2024,2,171.2
+Maluku,2024,3,430.3
+Maluku,2024,4,263.1
+Maluku,2024,5,545.8
+Maluku,2024,6,195.5
+Maluku,2024,7,388.4
+Maluku,2024,8,589.7
+Maluku,2024,9,148.5
+Maluku,2024,10,26.0
+Maluku,2024,11,30.2
+Maluku,2024,12,51.5
+Papua,2014,1,327.3
+Papua,2014,2,146.8
+Papua,2014,3,171.1
+Papua,2014,4,542.8
+Papua,2014,5,145.7
+Papua,2014,6,178.7
+Papua,2014,7,127.0
+Papua,2014,8,203.8
+Papua,2014,9,233.8
+Papua,2014,10,74.9
+Papua,2014,11,219.5
+Papua,2014,12,184.8
+Papua,2015,1,84.8
+Papua,2015,2,143.4
+Papua,2015,3,113.4
+Papua,2015,4,135.8
+Papua,2015,5,632.1
+Papua,2015,6,260.0
+Papua,2015,7,239.8
+Papua,2015,8,190.7
+Papua,2015,9,77.5
+Papua,2015,10,76.8
+Papua,2015,11,164.5
+Papua,2015,12,54.1
+Papua,2016,1,40.2
+Papua,2016,2,136.0
+Papua,2016,3,182.6
+Papua,2016,4,508.6
+Papua,2016,5,165.4
+Papua,2016,6,298.1
+Papua,2016,7,157.6
+Papua,2016,8,214.6
+Papua,2016,9,140.1
+Papua,2016,10,201.2
+Papua,2016,11,76.7
+Papua,2016,12,89.5
+Papua,2017,1,537.5
+Papua,2017,2,338.6
+Papua,2017,3,209.3
+Papua,2017,4,159.4
+Papua,2017,5,149.1
+Papua,2017,6,420.3
+Papua,2017,7,164.4
+Papua,2017,8,109.7
+Papua,2017,9,77.6
+Papua,2017,10,126.8
+Papua,2017,11,117.0
+Papua,2017,12,277.9
+Papua,2018,1,419.4
+Papua,2018,2,207.0
+Papua,2018,3,321.9
+Papua,2018,4,228.2
+Papua,2018,5,292.8
+Papua,2018,6,71.6
+Papua,2018,7,292.3
+Papua,2018,8,282.1
+Papua,2018,9,67.0
+Papua,2018,10,221.0
+Papua,2018,11,97.6
+Papua,2018,12,314.8
+Papua,2019,1,229.8
+Papua,2019,2,92.1
+Papua,2019,3,481.4
+Papua,2019,4,270.0
+Papua,2019,5,349.4
+Papua,2019,6,205.9
+Papua,2019,7,224.0
+Papua,2019,8,62.5
+Papua,2019,9,170.2
+Papua,2019,10,93.4
+Papua,2019,11,155.8
+Papua,2019,12,202.1
+Papua,2020,1,203.9
+Papua,2020,2,256.6
+Papua,2020,3,96.1
+Papua,2020,4,234.7
+Papua,2020,5,131.7
+Papua,2020,6,45.2
+Papua,2020,7,304.6
+Papua,2020,8,452.4
+Papua,2020,9,26.8
+Papua,2020,10,126.1
+Papua,2020,11,109.7
+Papua,2020,12,145.6
+Papua,2021,1,214.4
+Papua,2021,2,229.6
+Papua,2021,3,238.7
+Papua,2021,4,196.6
+Papua,2021,5,334.3
+Papua,2021,6,60.1
+Papua,2021,7,314.0
+Papua,2021,8,146.2
+Papua,2021,9,245.7
+Papua,2021,10,92.4
+Papua,2021,11,250.6
+Papua,2021,12,87.1
+Papua,2022,1,87.0
+Papua,2022,2,121.6
+Papua,2022,3,582.9
+Papua,2022,4,257.9
+Papua,2022,5,195.0
+Papua,2022,6,290.5
+Papua,2022,7,159.9
+Papua,2022,8,214.4
+Papua,2022,9,122.0
+Papua,2022,10,66.0
+Papua,2022,11,131.7
+Papua,2022,12,153.3
+Papua,2023,1,246.5
+Papua,2023,2,88.4
+Papua,2023,3,212.3
+Papua,2023,4,298.4
+Papua,2023,5,170.3
+Papua,2023,6,213.9
+Papua,2023,7,166.2
+Papua,2023,8,142.9
+Papua,2023,9,68.4
+Papua,2023,10,240.3
+Papua,2023,11,34.8
+Papua,2023,12,107.3
+Papua,2024,1,159.4
+Papua,2024,2,183.1
+Papua,2024,3,491.0
+Papua,2024,4,125.3
+Papua,2024,5,98.0
+Papua,2024,6,178.3
+Papua,2024,7,234.7
+Papua,2024,8,148.3
+Papua,2024,9,201.5
+Papua,2024,10,47.4
+Papua,2024,11,94.3
+Papua,2024,12,201.9
